@@ -143,6 +143,11 @@ hash = "a0a08557c2985af8f6c92adef8b654c8f8b239277c4bb8eb94810b22109cc351"
 metafile = true
 
 [[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "0bdddcb5c48cb5fb1fee738a7dcf0d06bcdaa95c6ec3e2ac85cc87ecad2d26ce"
+metafile = true
+
+[[files]]
 file = "mods/embers-atlas.pw.toml"
 hash = "e924e9ae2dd247e1acbd5f570cc51c03e4e7ec2e8c25eab4d756c677573943fa"
 metafile = true
