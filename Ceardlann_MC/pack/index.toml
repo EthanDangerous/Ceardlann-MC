@@ -113,11 +113,6 @@ hash = "e16341547a7e580456c1ec30e0b220ee6db94f40293b839e15d09d793468c0df"
 metafile = true
 
 [[files]]
-file = "mods/cropcritter.pw.toml"
-hash = "31f4d22c66e4ef06f29ee41e2f1786ee8178d8256d93254ebd1048b33bfe6ddf"
-metafile = true
-
-[[files]]
 file = "mods/curios.pw.toml"
 hash = "c2121765fa3c0ec67eb205911cddd28db3ab08ad1c5d55336a9fd7b4fa88b626"
 metafile = true
